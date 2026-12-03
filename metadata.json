@@ -1,0 +1,6 @@
+{
+  "name": "CuraDose — Medication Management & Adherence Suite",
+  "description": "Accessible clinical medication registry, smart dose scheduler, dosage safety alert engine, inventory tracker, and architecture blueprint.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
